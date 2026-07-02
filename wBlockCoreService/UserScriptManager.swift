@@ -125,6 +125,12 @@ enum BuiltInUserScripts {
             isEnabledByDefault: false
         ),
         BuiltInUserScriptDefinition(
+            name: "YouTube Auto-Skip",
+            url: "https://raw.githubusercontent.com/alealeluyah/wBlock/feat/youtube-auto-skip/userscripts/youtube-auto-skip.user.js",
+            isEnabledByDefault: true,
+            description: "Covers, mutes, and fast-forwards YouTube ads at 16x, then auto-clicks Skip. Blocks no requests, so it won't trip YouTube's anti-adblock."
+        ),
+        BuiltInUserScriptDefinition(
             name: "AdGuard Extra",
             url: "https://userscripts.adtidy.org/release/adguard-extra/1.0/adguard-extra.user.js",
             isEnabledByDefault: false
